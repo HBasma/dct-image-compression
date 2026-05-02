@@ -1,7 +1,5 @@
 # -----------------------
-# TP2 DCT & DCTI
 # HARROUCHE BASMA
-# BOUNAHAT HADJER
 # -----------------------
 import numpy as np
 import cv2
